@@ -25,7 +25,7 @@ export default {
         sentences: {
             title: "Exempelmeningar",
             tatoeba:
-                "Meningar från <tatoeba>Tatoeba</tatoeba>, baserade på Tanaka-korpusen av professor Yasuhito Tanaka. Exempelmeningarna i ordsökningen kommer också från Tanaka-korpusen.",
+                "Meningar från <tatoeba>Tatoeba</tatoeba>, baserade på Tanaka-korpusen av professor Yasuhito Tanaka. Exempelmeningarna i ordsökningen kommer också från Tanaka-korpusen. Vem som har skrivit en mening står på meningens sida på Tatoeba.",
             kevin: "Meningar som har tillhandahållits direkt av författaren till <kevin>Kevin Goes to Japan</kevin>.",
             own: "Meningar som Jotoba-teamet har lagt till.",
         },
@@ -45,7 +45,13 @@ export default {
         furigana: {
             title: "Furigana",
             text: "Furigana för ord och namn kommer från projektet <link>JmdictFurigana</link>, under samma licens som JMdict.",
+            sentences: "Furigana för exempelmeningar kommer från <link>Tatoeba</link>.",
         },
+        pitch: {
+            title: "Tonhöjdsaccent",
+            text: "Data om tonhöjdsaccent kommer från <link>UniDic</link>, © The UniDic Consortium.",
+        },
+        anki: "Jotoba väljer ut, kombinerar och bearbetar dessa data. Anki-lekar som exporteras från Jotoba anger källorna och deras licenser. Om du delar en sådan lek, behåll de uppgifterna.",
     },
     closing: "Programvara och typsnitt som Jotoba använder listas under <link>Licenser för öppen källkod</link>.",
 } satisfies PartialDict<typeof en>;

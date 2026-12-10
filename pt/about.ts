@@ -27,7 +27,7 @@ export default {
         sentences: {
             title: "Frases de exemplo",
             tatoeba:
-                "Frases do <tatoeba>Tatoeba</tatoeba>, baseadas no Corpus Tanaka do Prof. Yasuhito Tanaka. As frases de exemplo da pesquisa de palavras também vêm do Corpus Tanaka.",
+                "Frases do <tatoeba>Tatoeba</tatoeba>, baseadas no Corpus Tanaka do Prof. Yasuhito Tanaka. As frases de exemplo da pesquisa de palavras também vêm do Corpus Tanaka. Os autores de cada frase aparecem na página dela no Tatoeba.",
             kevin: "Frases cedidas diretamente pelo autor de <kevin>Kevin Goes to Japan</kevin>.",
             own: "Frases adicionadas pela equipe do Jotoba.",
         },
@@ -48,7 +48,13 @@ export default {
         furigana: {
             title: "Furigana",
             text: "O furigana de palavras e nomes vem do projeto <link>JmdictFurigana</link>, sob a mesma licença do JMdict.",
+            sentences: "O furigana das frases de exemplo vem do <link>Tatoeba</link>.",
         },
+        pitch: {
+            title: "Acento tonal",
+            text: "Os dados de acento tonal vêm do <link>UniDic</link>, © The UniDic Consortium.",
+        },
+        anki: "O Jotoba seleciona, combina e reformata esses dados. Os baralhos do Anki exportados do Jotoba indicam essas fontes e suas licenças. Se você compartilhar um baralho assim, mantenha essas indicações.",
     },
     closing: "Os softwares e as fontes que o Jotoba usa estão listados em <link>Licenças de código aberto</link>.",
 } satisfies PartialDict<typeof en>;
