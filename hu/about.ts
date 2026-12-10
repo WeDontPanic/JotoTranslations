@@ -26,7 +26,7 @@ export default {
         sentences: {
             title: "Példamondatok",
             tatoeba:
-                "Mondatok a <tatoeba>Tatoebáról</tatoeba>, Prof. Yasuhito Tanaka Tanaka-korpusza alapján. A szókeresés példamondatai szintén a Tanaka-korpuszból származnak.",
+                "Mondatok a <tatoeba>Tatoebáról</tatoeba>, Prof. Yasuhito Tanaka Tanaka-korpusza alapján. A szókeresés példamondatai szintén a Tanaka-korpuszból származnak. Az egyes mondatok szerzőit a mondat Tatoeba-oldala tünteti fel.",
             kevin: "Mondatok, amelyeket a <kevin>Kevin Goes to Japan</kevin> szerzője közvetlenül bocsátott a rendelkezésünkre.",
             own: "A Jotoba csapata által hozzáadott mondatok.",
         },
@@ -47,7 +47,13 @@ export default {
         furigana: {
             title: "Furigana",
             text: "A szavak és nevek furiganája a <link>JmdictFurigana</link> projektből származik, a JMdicttel azonos licenc alatt.",
+            sentences: "A példamondatok furiganája a <link>Tatoebáról</link> származik.",
         },
+        pitch: {
+            title: "Zenei hangsúly",
+            text: "A zenei hangsúly adatai a <link>UniDic</link> szótárból származnak, © The UniDic Consortium.",
+        },
+        anki: "A Jotoba válogatja, kombinálja és átformázza ezeket az adatokat. A Jotobából exportált Anki-paklik feltüntetik ezeket a forrásokat és licenceiket. Ha megosztasz egy ilyen paklit, hagyd meg ezeket az adatokat.",
     },
     closing:
         "A Jotoba által használt szoftvereket és betűtípusokat a <link>Nyílt forráskódú licencek</link> oldalon találod.",

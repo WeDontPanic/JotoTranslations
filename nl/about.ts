@@ -26,7 +26,7 @@ export default {
         sentences: {
             title: "Voorbeeldzinnen",
             tatoeba:
-                "Zinnen van <tatoeba>Tatoeba</tatoeba>, gebaseerd op het Tanaka-corpus van prof. Yasuhito Tanaka. Ook de voorbeeldzinnen in de woordzoekfunctie komen uit het Tanaka-corpus.",
+                "Zinnen van <tatoeba>Tatoeba</tatoeba>, gebaseerd op het Tanaka-corpus van prof. Yasuhito Tanaka. Ook de voorbeeldzinnen in de woordzoekfunctie komen uit het Tanaka-corpus. De auteurs van elke zin staan op de pagina van die zin bij Tatoeba.",
             kevin: "Zinnen die de auteur van <kevin>Kevin Goes to Japan</kevin> ons rechtstreeks heeft gegeven.",
             own: "Zinnen die het Jotoba-team heeft toegevoegd.",
         },
@@ -47,7 +47,13 @@ export default {
         furigana: {
             title: "Furigana",
             text: "De furigana voor woorden en namen komen uit het project <link>JmdictFurigana</link>, onder dezelfde licentie als JMdict.",
+            sentences: "De furigana van de voorbeeldzinnen komen van <link>Tatoeba</link>.",
         },
+        pitch: {
+            title: "Toonhoogteaccent",
+            text: "De gegevens over het toonhoogteaccent komen uit <link>UniDic</link>, © The UniDic Consortium.",
+        },
+        anki: "Jotoba selecteert, combineert en bewerkt deze gegevens. Anki-pakketten uit Jotoba vermelden deze bronnen en hun licenties. Deel je zo’n pakket, laat deze vermeldingen dan staan.",
     },
     closing: "Software en lettertypen die Jotoba gebruikt, vind je onder <link>Opensourcelicenties</link>.",
 } satisfies PartialDict<typeof en>;

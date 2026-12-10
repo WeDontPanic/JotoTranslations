@@ -25,7 +25,7 @@ export default {
         sentences: {
             title: "Primeri stavkov",
             tatoeba:
-                "Stavki iz projekta <tatoeba>Tatoeba</tatoeba>, ki temelji na korpusu Tanaka prof. Jasuhita Tanake. Tudi primeri stavkov pri iskanju besed so iz korpusa Tanaka.",
+                "Stavki iz projekta <tatoeba>Tatoeba</tatoeba>, ki temelji na korpusu Tanaka prof. Jasuhita Tanake. Tudi primeri stavkov pri iskanju besed so iz korpusa Tanaka. Avtorji posameznega stavka so navedeni na njegovi strani na Tatoebi.",
             kevin: "Stavki, ki nam jih je neposredno priskrbel avtor projekta <kevin>Kevin Goes to Japan</kevin>.",
             own: "Stavki, ki jih je dodala ekipa Jotobe.",
         },
@@ -46,7 +46,13 @@ export default {
         furigana: {
             title: "Furigana",
             text: "Furigana za besede in imena prihaja iz projekta <link>JmdictFurigana</link> pod isto licenco kot JMdict.",
+            sentences: "Furigana za primere stavkov prihaja iz projekta <link>Tatoeba</link>.",
         },
+        pitch: {
+            title: "Tonski naglas",
+            text: "Podatki o tonskem naglasu prihajajo iz <link>UniDic</link>, © The UniDic Consortium.",
+        },
+        anki: "Jotoba te podatke izbira, združuje in preoblikuje. Kupi Anki, izvoženi iz Jotobe, navajajo te vire in njihove licence. Če tak kup delite, ohranite te navedbe.",
     },
     closing: "Programska oprema in pisave, ki jih uporablja Jotoba, so navedene pod <link>Odprtokodne licence</link>.",
 } satisfies PartialDict<typeof en>;

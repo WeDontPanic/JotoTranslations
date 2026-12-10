@@ -277,6 +277,12 @@ export default {
                 dictionaryData: "Dictionary data",
                 sentence: "Sentence",
                 sentences: "Sentences",
+                /** Credit label of the pitch accent on the cards and in the deck description, furigana only there */
+                pitchData: "Pitch accent",
+                furigana: "Furigana",
+                /** Deck description: heading above the sources, the notice below them ({{file}}: name of the license file) */
+                sources: "Sources and licenses",
+                licenseNotice: "Selected, combined and reformatted for Anki by Jotoba. Each card names its sources. If you share or change this deck, keep these notes; parts under a ShareAlike license stay under that license. Full license texts: {{file}} in the deck’s media.",
             },
             privacy: "For the export, the list with its notes and labels goes to the Jotoba server. Nothing is stored there.",
             tooMany: "This list has {{count}} entries for Anki, an export takes at most {{max}}. Split it into smaller lists.",

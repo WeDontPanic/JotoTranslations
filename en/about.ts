@@ -24,7 +24,7 @@ export default {
         sentences: {
             title: "Example sentences",
             tatoeba:
-                "Sentences from <tatoeba>Tatoeba</tatoeba>, based on the Tanaka Corpus by Prof. Yasuhito Tanaka. Example sentences in the word search also come from the Tanaka Corpus.",
+                "Sentences from <tatoeba>Tatoeba</tatoeba>, based on the Tanaka Corpus by Prof. Yasuhito Tanaka. Example sentences in the word search also come from the Tanaka Corpus. The authors of each sentence are named on its page on Tatoeba.",
             kevin: "Sentences provided directly by the author of <kevin>Kevin Goes to Japan</kevin>.",
             own: "Sentences added by the Jotoba team.",
         },
@@ -45,7 +45,15 @@ export default {
         furigana: {
             title: "Furigana",
             text: "Furigana for words and names come from the <link>JmdictFurigana</link> project, under the same license as JMdict.",
+            sentences: "Furigana for example sentences come from <link>Tatoeba</link>.",
         },
+        /** UniDic, the source of the pitch accent of words */
+        pitch: {
+            title: "Pitch accent",
+            text: "Pitch accent data come from <link>UniDic</link>, © The UniDic Consortium.",
+        },
+        /** Below the sources: what Jotoba does with them, and the Anki decks */
+        anki: "Jotoba selects, combines and reformats this data. Anki decks exported from Jotoba name these sources and their licenses. If you share such a deck, keep these notes.",
     },
     closing: "Software and fonts used by Jotoba are listed under <link>Open source licenses</link>.",
 } as const satisfies Dict;

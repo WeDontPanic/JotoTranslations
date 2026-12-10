@@ -25,7 +25,7 @@ export default {
         sentences: {
             title: "例文",
             tatoeba:
-                "<tatoeba>Tatoeba</tatoeba>の例文です。田中康仁教授による田中コーパスをもとにしています。単語検索の例文も田中コーパスのものです。",
+                "<tatoeba>Tatoeba</tatoeba>の例文です。田中康仁教授による田中コーパスをもとにしています。単語検索の例文も田中コーパスのものです。各例文の作者はTatoebaの例文ページに記載されています。",
             kevin: "<kevin>Kevin Goes to Japan</kevin>の著者から直接提供していただいた例文です。",
             own: "Jotobaチームが追加した例文です。",
         },
@@ -46,7 +46,13 @@ export default {
         furigana: {
             title: "ふりがな",
             text: "単語と名前のふりがなは<link>JmdictFurigana</link>プロジェクトのもので、JMdictと同じライセンスです。",
+            sentences: "例文のふりがなは<link>Tatoeba</link>のものです。",
         },
+        pitch: {
+            title: "アクセント",
+            text: "アクセントのデータは<link>UniDic</link>のものです。© The UniDic Consortium",
+        },
+        anki: "Jotobaはこれらのデータを選び、組み合わせ、整形して使っています。JotobaからエクスポートしたAnkiのデッキには、これらの出典とライセンスが記載されています。デッキを共有するときは、この記載を残してください。",
     },
     closing: "Jotobaで使っているソフトウェアとフォントは<link>オープンソースライセンス</link>に掲載しています。",
 } satisfies PartialDict<typeof en>;
