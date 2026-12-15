@@ -78,6 +78,12 @@ export default {
         start: "Ta en snabb rundtur",
         hide: "Dölj tipset om rundturen",
     },
+    supportHint: {
+        label: "Stöd Jotoba",
+        question: "Gillar du Jotoba?",
+        cta: "Stöd det på Ko-fi",
+        hide: "Dölj till nästa uppdatering",
+    },
     loadError: {
         offline: "Du är offline. Det här kräver internet.",
         unreachable: "Jotoba går inte att nå just nu. Försök igen om en stund.",

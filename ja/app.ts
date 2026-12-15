@@ -78,6 +78,12 @@ export default {
         start: "使い方ツアーを開始",
         hide: "ツアーの案内を非表示",
     },
+    supportHint: {
+        label: "Jotobaを支援",
+        question: "Jotobaは役に立っていますか？",
+        cta: "Ko-fiで支援する",
+        hide: "次のアップデートまで非表示",
+    },
     loadError: {
         offline: "オフラインです。インターネット接続が必要です。",
         unreachable: "現在Jotobaに接続できません。少し待ってからもう一度お試しください。",

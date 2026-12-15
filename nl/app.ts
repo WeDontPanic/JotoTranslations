@@ -78,6 +78,12 @@ export default {
         start: "Korte rondleiding starten",
         hide: "Rondleidingstip verbergen",
     },
+    supportHint: {
+        label: "Jotoba steunen",
+        question: "Vind je Jotoba handig?",
+        cta: "Op Ko-fi steunen",
+        hide: "Verbergen tot de volgende update",
+    },
     loadError: {
         offline: "Je bent offline. Hiervoor is internet nodig.",
         unreachable: "Jotoba is nu niet bereikbaar. Probeer het zo opnieuw.",

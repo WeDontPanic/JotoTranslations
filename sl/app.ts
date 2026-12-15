@@ -80,6 +80,12 @@ export default {
         start: "Začni kratek ogled",
         hide: "Skrij namig za ogled",
     },
+    supportHint: {
+        label: "Podpora Jotobi",
+        question: "Vam je Jotoba všeč?",
+        cta: "Podprite jo na Ko-fiju",
+        hide: "Skrij do naslednje posodobitve",
+    },
     loadError: {
         offline: "Niste povezani. Za to je potreben internet.",
         unreachable: "Jotoba trenutno ni dosegljiva. Poskusite znova čez trenutek.",

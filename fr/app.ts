@@ -81,6 +81,12 @@ export default {
         start: "Faire une visite rapide",
         hide: "Masquer l’invitation à la visite",
     },
+    supportHint: {
+        label: "Soutenir Jotoba",
+        question: "Vous aimez Jotoba ?",
+        cta: "Le soutenir sur Ko-fi",
+        hide: "Masquer jusqu’à la prochaine mise à jour",
+    },
     loadError: {
         offline: "Vous êtes hors ligne. Cette action nécessite Internet.",
         unreachable: "Jotoba est injoignable pour le moment. Réessayez dans un instant.",

@@ -79,6 +79,12 @@ export default {
         start: "Пройти короткий тур",
         hide: "Скрыть подсказку о туре",
     },
+    supportHint: {
+        label: "Поддержать Jotoba",
+        question: "Вам нравится Jotoba?",
+        cta: "Поддержать на Ko-fi",
+        hide: "Скрыть до следующего обновления",
+    },
     loadError: {
         offline: "Вы офлайн. Для этого нужен интернет.",
         unreachable: "Jotoba сейчас недоступна. Попробуйте ещё раз чуть позже.",

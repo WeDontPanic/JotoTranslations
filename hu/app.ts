@@ -79,6 +79,12 @@ export default {
         start: "Rövid bemutató",
         hide: "Bemutató-tipp elrejtése",
     },
+    supportHint: {
+        label: "Jotoba támogatása",
+        question: "Tetszik a Jotoba?",
+        cta: "Támogasd a Ko-fin",
+        hide: "Elrejtés a következő frissítésig",
+    },
     loadError: {
         offline: "Offline vagy. Ehhez internet kell.",
         unreachable: "A Jotoba most nem érhető el. Próbáld újra egy kicsit később.",

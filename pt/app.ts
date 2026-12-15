@@ -80,6 +80,12 @@ export default {
         start: "Fazer um tour rápido",
         hide: "Ocultar dica do tour",
     },
+    supportHint: {
+        label: "Apoiar o Jotoba",
+        question: "Está gostando do Jotoba?",
+        cta: "Apoie no Ko-fi",
+        hide: "Ocultar até a próxima atualização",
+    },
     loadError: {
         offline: "Você está offline. Isto precisa de internet.",
         unreachable: "Não foi possível acessar o Jotoba agora. Tente de novo daqui a pouco.",

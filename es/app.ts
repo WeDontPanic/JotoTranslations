@@ -79,6 +79,12 @@ export default {
         start: "Hacer un recorrido rápido",
         hide: "Ocultar aviso del recorrido",
     },
+    supportHint: {
+        label: "Apoyar a Jotoba",
+        question: "¿Te gusta Jotoba?",
+        cta: "Apóyalo en Ko-fi",
+        hide: "Ocultar hasta la próxima actualización",
+    },
     loadError: {
         offline: "No tienes conexión. Esto necesita internet.",
         unreachable: "No se puede conectar con Jotoba ahora mismo. Vuelve a intentarlo en un momento.",

@@ -78,6 +78,12 @@ export default {
         start: "Kurze Tour starten",
         hide: "Tour-Hinweis ausblenden",
     },
+    supportHint: {
+        label: "Jotoba unterstützen",
+        question: "Gefällt dir Jotoba?",
+        cta: "Auf Ko-fi unterstützen",
+        hide: "Bis zum nächsten Update ausblenden",
+    },
     loadError: {
         offline: "Du bist offline. Dafür brauchst du Internet.",
         unreachable: "Jotoba ist gerade nicht erreichbar. Versuch es gleich noch mal.",
