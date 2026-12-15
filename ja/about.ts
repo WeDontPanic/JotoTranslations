@@ -21,6 +21,8 @@ export default {
         dictionary: {
             title: "単語・漢字・名前",
             text: "単語・漢字・名前のデータは、<jmdict>JMdict</jmdict>、<kanjidic>KANJIDIC2</kanjidic>、<kradfile>KRADFILE</kradfile>、<jmnedict>JMnedict</jmnedict>を利用しています。これらのファイルは<edrdg>Electronic Dictionary Research and Development Group</edrdg>の所有物です。",
+            translations:
+                "JMdictには他の言語の意味も含まれており、その著作権は各編纂者にあります。ドイツ語はUlrich Apelによる<wadoku>WaDoku</wadoku>、ロシア語は<warodai>Warodai</warodai>（Vitaly Zagrebelnyによる変換）、スペイン語は<hispadic>HISPADIC</hispadic>とFrancisco BarberanによるRUI辞書、フランス語はJean-Marc Desperrierによる<dicofj>Dictionnaire français-japonais</dicofj>とJMdict国際化プロジェクト、ハンガリー語は<varga>István Varga</varga>による辞書、オランダ語はルーヴェン・カトリック大学の<waran>Waran Jiten</waran>プロジェクト、スロベニア語はKristina HmeljakとTomaž Erjavecが提供したJASLOV、スウェーデン語はJSVEDICによるものです。",
         },
         sentences: {
             title: "例文",

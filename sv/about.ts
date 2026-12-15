@@ -21,6 +21,8 @@ export default {
         dictionary: {
             title: "Ord, kanji och namn",
             text: "Data om ord, kanji och namn kommer från <jmdict>JMdict</jmdict>, <kanjidic>KANJIDIC2</kanjidic>, <kradfile>KRADFILE</kradfile> och <jmnedict>JMnedict</jmnedict>. Filerna ägs av <edrdg>Electronic Dictionary Research and Development Group</edrdg>.",
+            translations:
+                "JMdict innehåller också betydelser på andra språk, och upphovsrätten till dem ligger hos dem som sammanställt dem: tyska från <wadoku>WaDoku</wadoku> av Ulrich Apel, ryska från <warodai>Warodai</warodai> (konverterat av Vitaly Zagrebelny), spanska från <hispadic>HISPADIC</hispadic> och RUI-ordboken av Francisco Barberan, franska från <dicofj>Dictionnaire français-japonais</dicofj> av Jean-Marc Desperrier och JMdicts internationaliseringsprojekt, ungerska från ordböckerna av <varga>István Varga</varga>, nederländska från projektet <waran>Waran Jiten</waran> vid KU Leuven, slovenska från JASLOV, tillhandahållet av Kristina Hmeljak och Tomaž Erjavec, och svenska från JSVEDIC.",
         },
         sentences: {
             title: "Exempelmeningar",

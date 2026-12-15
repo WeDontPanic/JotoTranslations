@@ -21,6 +21,8 @@ export default {
         dictionary: {
             title: "Слова, кандзи и имена",
             text: "Данные о словах, кандзи и именах взяты из <jmdict>JMdict</jmdict>, <kanjidic>KANJIDIC2</kanjidic>, <kradfile>KRADFILE</kradfile> и <jmnedict>JMnedict</jmnedict>. Эти файлы принадлежат <edrdg>Electronic Dictionary Research and Development Group</edrdg>.",
+            translations:
+                "JMdict содержит также значения на других языках; авторские права на них принадлежат их составителям: немецкие из <wadoku>WaDoku</wadoku> Ульриха Апеля, русские из <warodai>Warodai</warodai> (конвертировал Виталий Загребельный), испанские из <hispadic>HISPADIC</hispadic> и словаря RUI Франсиско Барберана, французские из <dicofj>Dictionnaire français-japonais</dicofj> Жан-Марка Деперрье и проекта интернационализации JMdict, венгерские из словарей <varga>Иштвана Варги</varga>, нидерландские из проекта <waran>Waran Jiten</waran> Лёвенского католического университета, словенские из JASLOV, предоставленного Кристиной Хмеляк и Томажем Эрьявецем, шведские из JSVEDIC.",
         },
         sentences: {
             title: "Примеры предложений",

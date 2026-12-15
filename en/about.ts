@@ -20,6 +20,9 @@ export default {
         dictionary: {
             title: "Words, kanji and names",
             text: "Word, kanji and name data come from <jmdict>JMdict</jmdict>, <kanjidic>KANJIDIC2</kanjidic>, <kradfile>KRADFILE</kradfile> and <jmnedict>JMnedict</jmnedict>. These files are the property of the <edrdg>Electronic Dictionary Research and Development Group</edrdg>.",
+            /** Where the meanings in other languages within JMdict come from (EDRDG's WWWJDIC documentation) */
+            translations:
+                "JMdict also contains meanings in other languages, whose compilers hold the copyright to them: German from <wadoku>WaDoku</wadoku> by Ulrich Apel, Russian from <warodai>Warodai</warodai> (converted by Vitaly Zagrebelny), Spanish from <hispadic>HISPADIC</hispadic> and the RUI dictionary by Francisco Barberan, French from the <dicofj>Dictionnaire français-japonais</dicofj> by Jean-Marc Desperrier and the JMdict internationalization project, Hungarian from the dictionaries by <varga>István Varga</varga>, Dutch from the <waran>Waran Jiten</waran> project at KU Leuven, Slovenian from JASLOV, provided by Kristina Hmeljak and Tomaž Erjavec, and Swedish from JSVEDIC.",
         },
         sentences: {
             title: "Example sentences",

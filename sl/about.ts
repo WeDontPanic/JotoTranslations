@@ -21,6 +21,8 @@ export default {
         dictionary: {
             title: "Besede, kandži in imena",
             text: "Podatki o besedah, kandžijih in imenih prihajajo iz <jmdict>JMdict</jmdict>, <kanjidic>KANJIDIC2</kanjidic>, <kradfile>KRADFILE</kradfile> in <jmnedict>JMnedict</jmnedict>. Te datoteke so last skupine <edrdg>Electronic Dictionary Research and Development Group</edrdg>.",
+            translations:
+                "JMdict vsebuje tudi pomene v drugih jezikih, avtorske pravice zanje pa imajo njihovi sestavljavci: nemščina iz <wadoku>WaDoku</wadoku> Ulricha Apla, ruščina iz <warodai>Warodai</warodai> (pretvoril Vitaly Zagrebelny), španščina iz <hispadic>HISPADIC</hispadic> in slovarja RUI Francisca Barberana, francoščina iz <dicofj>Dictionnaire français-japonais</dicofj> Jean-Marca Desperriera in projekta internacionalizacije JMdict, madžarščina iz slovarjev <varga>Istvána Varge</varga>, nizozemščina iz projekta <waran>Waran Jiten</waran> univerze KU Leuven, slovenščina iz slovarja JASLOV, ki sta ga dala na voljo Kristina Hmeljak in Tomaž Erjavec, švedščina pa iz JSVEDIC.",
         },
         sentences: {
             title: "Primeri stavkov",
