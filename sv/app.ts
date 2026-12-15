@@ -36,7 +36,7 @@ export default {
             licenses: "Licenser för öppen källkod",
         },
         support: {
-            title: "Stöd oss",
+            title: "Stöd Jotoba",
             kofi: "Stöd Jotoba på Ko-fi",
         },
         socials: {

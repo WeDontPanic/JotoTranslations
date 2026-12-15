@@ -36,7 +36,7 @@ export default {
             licenses: "Opensourcelicenties",
         },
         support: {
-            title: "Steun ons",
+            title: "Steun Jotoba",
             kofi: "Steun Jotoba op Ko-fi",
         },
         socials: {

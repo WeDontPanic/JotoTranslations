@@ -35,7 +35,7 @@ export default {
             licenses: "Open source licenses",
         },
         support: {
-            title: "Support us",
+            title: "Support Jotoba",
             kofi: "Support Jotoba on Ko-fi",
         },
         socials: {

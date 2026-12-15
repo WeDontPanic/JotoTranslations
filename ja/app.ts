@@ -36,7 +36,7 @@ export default {
             licenses: "オープンソースライセンス",
         },
         support: {
-            title: "支援",
+            title: "Jotobaを支援",
             kofi: "Ko-fiでJotobaを支援する",
         },
         socials: {

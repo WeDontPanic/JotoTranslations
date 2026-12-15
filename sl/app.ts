@@ -36,7 +36,7 @@ export default {
             licenses: "Odprtokodne licence",
         },
         support: {
-            title: "Podprite nas",
+            title: "Podprite Jotobo",
             kofi: "Podprite Jotobo na Ko-fiju",
         },
         socials: {

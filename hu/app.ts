@@ -36,7 +36,7 @@ export default {
             licenses: "Nyílt forráskódú licencek",
         },
         support: {
-            title: "Támogass minket",
+            title: "Támogasd a Jotobát",
             kofi: "Támogasd a Jotobát a Ko-fin",
         },
         socials: {
