@@ -22,6 +22,8 @@ export default {
         dictionary: {
             title: "Szavak, kandzsik és nevek",
             text: "A szavak, kandzsik és nevek adatai a <jmdict>JMdict</jmdict>, a <kanjidic>KANJIDIC2</kanjidic>, a <kradfile>KRADFILE</kradfile> és a <jmnedict>JMnedict</jmnedict> fájlokból származnak. Ezek a fájlok az <edrdg>Electronic Dictionary Research and Development Group</edrdg> tulajdonában vannak.",
+            translations:
+                "A JMdict más nyelvű jelentéseket is tartalmaz, ezek szerzői joga az összeállítóikat illeti: a német Ulrich Apel <wadoku>WaDoku</wadoku> szótárából, az orosz a <warodai>Warodai</warodai> szótárból (Vitaly Zagrebelny átalakításában), a spanyol a <hispadic>HISPADIC</hispadic> szótárból és Francisco Barberan RUI szótárából, a francia Jean-Marc Desperrier <dicofj>Dictionnaire français-japonais</dicofj> szótárából és a JMdict nemzetköziesítési projektjéből, a magyar <varga>Varga István</varga> japán–magyar szótárából, a holland a Leuveni Katolikus Egyetem <waran>Waran Jiten</waran> projektjéből, a szlovén a Kristina Hmeljak és Tomaž Erjavec által rendelkezésre bocsátott JASLOV-ból, a svéd pedig a JSVEDIC-ből származik.",
         },
         sentences: {
             title: "Példamondatok",

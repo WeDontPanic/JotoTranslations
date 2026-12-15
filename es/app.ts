@@ -36,8 +36,8 @@ export default {
             licenses: "Licencias de código abierto",
         },
         support: {
-            title: "Apóyanos",
-            paypal: "Los donativos se reparten entre los desarrolladores",
+            title: "Apoya a Jotoba",
+            kofi: "Apoya a Jotoba en Ko-fi",
         },
         socials: {
             title: "Redes sociales",
@@ -78,6 +78,12 @@ export default {
         newHere: "¿Primera vez aquí?",
         start: "Hacer un recorrido rápido",
         hide: "Ocultar aviso del recorrido",
+    },
+    supportHint: {
+        label: "Apoyar a Jotoba",
+        question: "¿Te gusta Jotoba?",
+        cta: "Apóyalo en Ko-fi",
+        hide: "Ocultar hasta la próxima actualización",
     },
     loadError: {
         offline: "No tienes conexión. Esto necesita internet.",

@@ -6,6 +6,7 @@ export default {
     imprint: {
         title: "Kontaktuppgifter",
         description: "Kontaktuppgifter och juridisk information om Jotoba.",
+        country: "Tyskland",
         contact: "Kontakt",
         email: "E-post: <link>{{email}}</link>",
     },

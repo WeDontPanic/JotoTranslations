@@ -5,6 +5,8 @@ export default {
     imprint: {
         title: "Imprint",
         description: "Imprint and legal information about Jotoba.",
+        /** Last line of the postal address */
+        country: "Germany",
         contact: "Contact information",
         email: "Email: <link>{{email}}</link>",
     },

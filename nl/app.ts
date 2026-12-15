@@ -36,8 +36,8 @@ export default {
             licenses: "Opensourcelicenties",
         },
         support: {
-            title: "Steun ons",
-            paypal: "Donaties worden verdeeld onder de ontwikkelaars",
+            title: "Steun Jotoba",
+            kofi: "Steun Jotoba op Ko-fi",
         },
         socials: {
             title: "Sociale media",
@@ -77,6 +77,12 @@ export default {
         newHere: "Nieuw hier?",
         start: "Korte rondleiding starten",
         hide: "Rondleidingstip verbergen",
+    },
+    supportHint: {
+        label: "Jotoba steunen",
+        question: "Vind je Jotoba handig?",
+        cta: "Op Ko-fi steunen",
+        hide: "Verbergen tot de volgende update",
     },
     loadError: {
         offline: "Je bent offline. Hiervoor is internet nodig.",

@@ -36,8 +36,8 @@ export default {
             licenses: "Licenser för öppen källkod",
         },
         support: {
-            title: "Stöd oss",
-            paypal: "Donationer delas mellan utvecklarna",
+            title: "Stöd Jotoba",
+            kofi: "Stöd Jotoba på Ko-fi",
         },
         socials: {
             title: "Sociala medier",
@@ -77,6 +77,12 @@ export default {
         newHere: "Ny här?",
         start: "Ta en snabb rundtur",
         hide: "Dölj tipset om rundturen",
+    },
+    supportHint: {
+        label: "Stöd Jotoba",
+        question: "Gillar du Jotoba?",
+        cta: "Stöd det på Ko-fi",
+        hide: "Dölj till nästa uppdatering",
     },
     loadError: {
         offline: "Du är offline. Det här kräver internet.",

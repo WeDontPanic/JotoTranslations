@@ -37,7 +37,7 @@ export default {
         },
         support: {
             title: "Apoie o Jotoba",
-            paypal: "As doações são divididas entre os desenvolvedores",
+            kofi: "Apoie o Jotoba no Ko-fi",
         },
         socials: {
             title: "Redes sociais",
@@ -79,6 +79,12 @@ export default {
         newHere: "Novo por aqui?",
         start: "Fazer um tour rápido",
         hide: "Ocultar dica do tour",
+    },
+    supportHint: {
+        label: "Apoiar o Jotoba",
+        question: "Está gostando do Jotoba?",
+        cta: "Apoie no Ko-fi",
+        hide: "Ocultar até a próxima atualização",
     },
     loadError: {
         offline: "Você está offline. Isto precisa de internet.",

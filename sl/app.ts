@@ -36,8 +36,8 @@ export default {
             licenses: "Odprtokodne licence",
         },
         support: {
-            title: "Podprite nas",
-            paypal: "Donacije si razdelijo razvijalci",
+            title: "Podprite Jotobo",
+            kofi: "Podprite Jotobo na Ko-fiju",
         },
         socials: {
             title: "Družbena omrežja",
@@ -79,6 +79,12 @@ export default {
         newHere: "Prvič tukaj?",
         start: "Začni kratek ogled",
         hide: "Skrij namig za ogled",
+    },
+    supportHint: {
+        label: "Podpora Jotobi",
+        question: "Vam je Jotoba všeč?",
+        cta: "Podprite jo na Ko-fiju",
+        hide: "Skrij do naslednje posodobitve",
     },
     loadError: {
         offline: "Niste povezani. Za to je potreben internet.",

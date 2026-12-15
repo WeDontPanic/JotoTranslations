@@ -6,6 +6,7 @@ export default {
     imprint: {
         title: "Impresszum",
         description: "Impresszum és jogi információk a Jotobáról.",
+        country: "Németország",
         contact: "Elérhetőség",
         email: "E-mail: <link>{{email}}</link>",
     },

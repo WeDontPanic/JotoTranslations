@@ -36,8 +36,8 @@ export default {
             licenses: "オープンソースライセンス",
         },
         support: {
-            title: "支援",
-            paypal: "寄付は開発者の間で分配されます",
+            title: "Jotobaを支援",
+            kofi: "Ko-fiでJotobaを支援する",
         },
         socials: {
             title: "SNS",
@@ -77,6 +77,12 @@ export default {
         newHere: "初めてですか？",
         start: "使い方ツアーを開始",
         hide: "ツアーの案内を非表示",
+    },
+    supportHint: {
+        label: "Jotobaを支援",
+        question: "Jotobaは役に立っていますか？",
+        cta: "Ko-fiで支援する",
+        hide: "次のアップデートまで非表示",
     },
     loadError: {
         offline: "オフラインです。インターネット接続が必要です。",

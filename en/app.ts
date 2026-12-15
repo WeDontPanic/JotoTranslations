@@ -35,8 +35,8 @@ export default {
             licenses: "Open source licenses",
         },
         support: {
-            title: "Support us",
-            paypal: "Donations are shared between the developers",
+            title: "Support Jotoba",
+            kofi: "Support Jotoba on Ko-fi",
         },
         socials: {
             title: "Socials",
@@ -77,6 +77,13 @@ export default {
         newHere: "New here?",
         start: "Take a quick tour",
         hide: "Hide tour hint",
+    },
+    // Invite to support Jotoba on Ko-fi, at the bottom right of the start page (website only)
+    supportHint: {
+        label: "Support Jotoba",
+        question: "Enjoying Jotoba?",
+        cta: "Support it on Ko-fi",
+        hide: "Hide until the next update",
     },
     // Something the user asked for couldn't load (toast), or a page couldn't (in place of the page)
     loadError: {

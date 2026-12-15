@@ -23,6 +23,8 @@ export default {
         dictionary: {
             title: "Palavras, kanji e nomes",
             text: "Os dados de palavras, kanji e nomes vêm de <jmdict>JMdict</jmdict>, <kanjidic>KANJIDIC2</kanjidic>, <kradfile>KRADFILE</kradfile> e <jmnedict>JMnedict</jmnedict>. Esses arquivos são propriedade do <edrdg>Electronic Dictionary Research and Development Group</edrdg>.",
+            translations:
+                "O JMdict também contém significados em outros idiomas, cujos direitos autorais pertencem a quem os compilou: alemão do <wadoku>WaDoku</wadoku>, de Ulrich Apel; russo do <warodai>Warodai</warodai> (convertido por Vitaly Zagrebelny); espanhol do <hispadic>HISPADIC</hispadic> e do dicionário RUI, de Francisco Barberan; francês do <dicofj>Dictionnaire français-japonais</dicofj>, de Jean-Marc Desperrier, e do projeto de internacionalização do JMdict; húngaro do dicionário japonês-húngaro de <varga>István Varga</varga>; holandês do projeto <waran>Waran Jiten</waran> da KU Leuven; esloveno do JASLOV, disponibilizado por Kristina Hmeljak e Tomaž Erjavec; e sueco do JSVEDIC.",
         },
         sentences: {
             title: "Frases de exemplo",

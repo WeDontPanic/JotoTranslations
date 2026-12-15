@@ -22,6 +22,8 @@ export default {
         dictionary: {
             title: "Wörter, Kanji und Namen",
             text: "Die Daten zu Wörtern, Kanji und Namen stammen aus <jmdict>JMdict</jmdict>, <kanjidic>KANJIDIC2</kanjidic>, <kradfile>KRADFILE</kradfile> und <jmnedict>JMnedict</jmnedict>. Diese Dateien sind Eigentum der <edrdg>Electronic Dictionary Research and Development Group</edrdg>.",
+            translations:
+                "JMdict enthält auch Bedeutungen in anderen Sprachen; die Rechte daran liegen bei denen, die sie zusammengestellt haben: Deutsch aus <wadoku>WaDoku</wadoku> von Ulrich Apel, Russisch aus <warodai>Warodai</warodai> (umgewandelt von Vitaly Zagrebelny), Spanisch aus <hispadic>HISPADIC</hispadic> und dem RUI-Wörterbuch von Francisco Barberan, Französisch aus dem <dicofj>Dictionnaire français-japonais</dicofj> von Jean-Marc Desperrier und dem JMdict-Internationalisierungsprojekt, Ungarisch aus dem japanisch-ungarischen Wörterbuch von <varga>István Varga</varga>, Niederländisch aus dem Projekt <waran>Waran Jiten</waran> der KU Leuven, Slowenisch aus JASLOV, bereitgestellt von Kristina Hmeljak und Tomaž Erjavec, und Schwedisch aus JSVEDIC.",
         },
         sentences: {
             title: "Beispielsätze",

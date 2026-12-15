@@ -36,8 +36,8 @@ export default {
             licenses: "Nyílt forráskódú licencek",
         },
         support: {
-            title: "Támogass minket",
-            paypal: "Az adományokon a fejlesztők osztoznak",
+            title: "Támogasd a Jotobát",
+            kofi: "Támogasd a Jotobát a Ko-fin",
         },
         socials: {
             title: "Közösségi média",
@@ -78,6 +78,12 @@ export default {
         newHere: "Új vagy itt?",
         start: "Rövid bemutató",
         hide: "Bemutató-tipp elrejtése",
+    },
+    supportHint: {
+        label: "Jotoba támogatása",
+        question: "Tetszik a Jotoba?",
+        cta: "Támogasd a Ko-fin",
+        hide: "Elrejtés a következő frissítésig",
     },
     loadError: {
         offline: "Offline vagy. Ehhez internet kell.",
