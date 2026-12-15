@@ -37,7 +37,7 @@ export default {
         },
         support: {
             title: "支援",
-            paypal: "寄付は開発者の間で分配されます",
+            kofi: "Ko-fiでJotobaを支援する",
         },
         socials: {
             title: "SNS",

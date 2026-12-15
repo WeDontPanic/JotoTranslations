@@ -37,7 +37,7 @@ export default {
         },
         support: {
             title: "Podprite nas",
-            paypal: "Donacije si razdelijo razvijalci",
+            kofi: "Podprite Jotobo na Ko-fi",
         },
         socials: {
             title: "Družbena omrežja",

@@ -37,7 +37,7 @@ export default {
         },
         support: {
             title: "Támogass minket",
-            paypal: "Az adományokon a fejlesztők osztoznak",
+            kofi: "Támogasd a Jotobát a Ko-fin",
         },
         socials: {
             title: "Közösségi média",
