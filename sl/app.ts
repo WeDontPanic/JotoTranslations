@@ -37,7 +37,7 @@ export default {
         },
         support: {
             title: "Podprite nas",
-            kofi: "Podprite Jotobo na Ko-fi",
+            kofi: "Podprite Jotobo na Ko-fiju",
         },
         socials: {
             title: "Družbena omrežja",
