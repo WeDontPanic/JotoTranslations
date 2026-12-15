@@ -6,6 +6,7 @@ export default {
     imprint: {
         title: "Mentions légales",
         description: "Mentions légales et informations juridiques sur Jotoba.",
+        country: "Allemagne",
         contact: "Coordonnées",
         email: "E-mail : <link>{{email}}</link>",
     },

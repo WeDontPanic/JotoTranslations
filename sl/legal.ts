@@ -6,6 +6,7 @@ export default {
     imprint: {
         title: "Impresum",
         description: "Impresum in pravni podatki o Jotobi.",
+        country: "Nemčija",
         contact: "Kontaktni podatki",
         email: "E-pošta: <link>{{email}}</link>",
     },

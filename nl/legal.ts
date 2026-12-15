@@ -6,6 +6,7 @@ export default {
     imprint: {
         title: "Colofon",
         description: "Colofon en juridische informatie over Jotoba.",
+        country: "Duitsland",
         contact: "Contactgegevens",
         email: "E-mail: <link>{{email}}</link>",
     },
